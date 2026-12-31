@@ -4,7 +4,16 @@
 
 ![宝箱怪模型展示，闭嘴待机、等待投喂和打开仓储](showcase.png)
 
-**Minecraft 1.21.1 · NeoForge 21.1.248 · [下载本体和可选附属](https://github.com/Wabereit/Treasure-Golem/releases/latest)**
+## Minecraft 1.21.1 · Java 21
+
+**按加载器选择一行下载。** 本体可以单独使用，物资袋需要同一行的本体。多人游戏请在客户端和服务端安装相同的模组。
+
+| 加载器 | 宝箱怪本体 | 物资袋附属（可选） |
+| --- | --- | --- |
+| Fabric Loader 0.16.14 + Fabric API 0.116.6+1.21.1 | [Fabric 2.4.1](https://github.com/Wabereit/Treasure-Golem/releases/download/v2.4.1/treasuregolem-fabric-2.4.1.jar) | [Fabric 1.1.0](https://github.com/Wabereit/Treasure-Golem/releases/download/v2.4.1/treasuregolem-packing-fabric-1.1.0.jar) |
+| NeoForge 21.1.248 | [NeoForge 2.4.1](https://github.com/Wabereit/Treasure-Golem/releases/download/v2.4.1/treasuregolem-neoforge-2.4.1.jar) | [NeoForge 1.1.0](https://github.com/Wabereit/Treasure-Golem/releases/download/v2.4.1/treasuregolem-packing-neoforge-1.1.0.jar) |
+
+请勿混装两个加载器的文件。Fabric 版支持原版潜影盒寄放，依赖 NeoForge 专用接口的第三方背包兼容不包含在 Fabric 版中。更新前请备份整个世界，不建议直接切换已有存档的加载器。
 
 ## 唤醒宝箱怪
 
@@ -40,7 +49,8 @@
 
 ## 安装
 
-1. 安装 Minecraft 1.21.1 和 NeoForge 21.1.248。
+1. 安装 Minecraft 1.21.1 和上表中的一种加载器。Fabric 用户还需安装对应版本的 Fabric API。
 2. 从 [Releases](https://github.com/Wabereit/Treasure-Golem/releases) 下载本体 JAR。需要物资袋时，再下载附属 JAR。
 3. 将选好的 JAR 放入游戏实例的 `mods` 目录。多人游戏请在客户端和服务端安装相同版本。
 4. 更新前备份世界并移除旧版同名模组，避免重复加载。
+

@@ -4,6 +4,15 @@
 
 ![宝箱怪模型展示，闭嘴待机、等待投喂和打开仓储](showcase.png)
 
+## Minecraft 26.4.1 · Java 25
+
+**预发布版，建议先用新世界测试。** 本体可以单独使用，物资袋需要同一行的本体。多人游戏请在客户端和服务端安装相同的模组。
+
+| 加载器 | 宝箱怪本体 | 物资袋附属（可选） |
+| --- | --- | --- |
+| Fabric Loader 0.20.1 + Fabric API 0.170.1+26.4.1 | [Fabric 2.4.1](https://github.com/Wabereit/Treasure-Golem/releases/download/mc26.4.1-v2.4.1/treasuregolem-fabric-26.4.1-2.4.1.jar) | [Fabric 1.1.0](https://github.com/Wabereit/Treasure-Golem/releases/download/mc26.4.1-v2.4.1/treasuregolem-packing-fabric-26.4.1-1.1.0.jar) |
+| NeoForge 26.4.1.7-beta | [NeoForge 2.4.1](https://github.com/Wabereit/Treasure-Golem/releases/download/mc26.4.1-v2.4.1/treasuregolem-neoforge-26.4.1-2.4.1.jar) | [NeoForge 1.1.0](https://github.com/Wabereit/Treasure-Golem/releases/download/mc26.4.1-v2.4.1/treasuregolem-packing-neoforge-26.4.1-1.1.0.jar) |
+
 ## Minecraft 1.21.1 · Java 21
 
 **按加载器选择一行下载。** 本体可以单独使用，物资袋需要同一行的本体。多人游戏请在客户端和服务端安装相同的模组。
@@ -19,8 +28,8 @@
 
 | 加载器 | 宝箱怪本体 | 物资袋附属（可选） |
 | --- | --- | --- |
-| Fabric Loader 0.16.14 + Fabric API 0.92.6+1.20.1 | [Fabric 2.4.1](https://github.com/Wabereit/Treasure-Golem/releases/download/mc1.20.1-v2.4.1/treasuregolem-fabric-1.20.1-2.4.1.jar) | [Fabric 1.1.0](https://github.com/Wabereit/Treasure-Golem/releases/download/mc1.20.1-v2.4.1/treasuregolem-packing-fabric-1.20.1-1.1.0.jar) |
-| NeoForge 47.1.106 | [NeoForge 2.4.1](https://github.com/Wabereit/Treasure-Golem/releases/download/mc1.20.1-v2.4.1/treasuregolem-neoforge-1.20.1-2.4.1.jar) | [NeoForge 1.1.0](https://github.com/Wabereit/Treasure-Golem/releases/download/mc1.20.1-v2.4.1/treasuregolem-packing-neoforge-1.20.1-1.1.0.jar) |
+| Fabric Loader 0.16.14 + Fabric API 0.92.6+1.20.1 | [Fabric 2.4.2](https://github.com/Wabereit/Treasure-Golem/releases/download/mc1.20.1-v2.4.2/treasuregolem-fabric-1.20.1-2.4.2.jar) | [Fabric 1.1.0](https://github.com/Wabereit/Treasure-Golem/releases/download/mc1.20.1-v2.4.2/treasuregolem-packing-fabric-1.20.1-1.1.0.jar) |
+| NeoForge 47.1.106 | [NeoForge 2.4.2](https://github.com/Wabereit/Treasure-Golem/releases/download/mc1.20.1-v2.4.2/treasuregolem-neoforge-1.20.1-2.4.2.jar) | [NeoForge 1.1.0](https://github.com/Wabereit/Treasure-Golem/releases/download/mc1.20.1-v2.4.2/treasuregolem-packing-neoforge-1.20.1-1.1.0.jar) |
 
 请勿混装两个加载器的文件。Fabric 版支持原版潜影盒寄放，依赖 NeoForge 专用接口的第三方背包兼容不包含在 Fabric 版中。更新前请备份整个世界，不建议直接切换已有存档的加载器。
 

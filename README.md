@@ -33,6 +33,14 @@
 
 请勿混装两个加载器的文件。Fabric 版支持原版潜影盒寄放，依赖 NeoForge 专用接口的第三方背包兼容不包含在 Fabric 版中。更新前请备份整个世界，不建议直接切换已有存档的加载器。
 
+## Minecraft 1.20 · Java 17
+
+仅适用于 Minecraft 1.20。物资袋需要同时安装本体。多人游戏请在客户端和服务端安装相同的模组。
+
+| 加载器 | 宝箱怪本体 | 物资袋附属（可选） |
+| --- | --- | --- |
+| Fabric Loader 0.16.14 + Fabric API 0.83.0+1.20 | [Fabric 2.4.2](https://github.com/Wabereit/Treasure-Golem/releases/download/mc1.20-v2.4.2/treasuregolem-fabric-1.20-2.4.2.jar) | [Fabric 1.1.0](https://github.com/Wabereit/Treasure-Golem/releases/download/mc1.20-v2.4.2/treasuregolem-packing-fabric-1.20-1.1.0.jar) |
+
 ## 唤醒宝箱怪
 
 用 25 个木桶围成 3×3×3 的结构，正中心留空，外侧任意一面的正中间再留一格。最后在这一格放入普通箱子，宝箱怪就会成型。它的脸朝向箱子的正面。
